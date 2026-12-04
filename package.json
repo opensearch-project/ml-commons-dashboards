@@ -18,5 +18,8 @@
     "@testing-library/user-event": "^14.4.3",
     "husky": "^8.0.0",
     "lint-staged": "^10.0.0"
+  },
+  "resolutions": {
+    "cross-spawn": "7.1.0"
   }
 }
